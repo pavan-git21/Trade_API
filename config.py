@@ -1,0 +1,5 @@
+import os
+OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY", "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")
+API_TOKEN = "mysecrettoken"
+RATE_LIMIT_REQUESTS = 5
+RATE_LIMIT_WINDOW = 60
